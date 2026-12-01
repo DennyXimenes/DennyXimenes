@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Denny Ximenes — Desenvolvedor de aplicativos</title>
+  <desc id="desc">Apresentação profissional, Android, Windows e Web; fundo escuro em tons de verde.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10251D"/><stop offset="1" stop-color="#08150F"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#2EA44F"/><stop offset="1" stop-color="#81E69D"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#5AAF78" stroke-opacity=".1"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="1198" height="318" rx="22" fill="url(#bg)" stroke="#285E40" stroke-width="2"/>
+  <rect x="1" y="1" width="1198" height="318" rx="22" fill="url(#grid)"/>
+  <path d="M715 319L1000 0H1199V319Z" fill="#183B2A" opacity=".77"/>
+  <path d="M940 0L655 320M1035 0L750 320M1130 0L845 320" stroke="#58BC7A" stroke-opacity=".12" stroke-width="1.5"/>
+  <rect x="58" y="53" width="67" height="5" rx="2.5" fill="url(#accent)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="58" y="90" fill="#8DE8A6" font-size="16" font-weight="700" letter-spacing="3.4">PORTFÓLIO DIGITAL</text>
+    <text x="54" y="156" fill="#F6F9F7" font-size="65" font-weight="800" letter-spacing="-1.4">Denny Ximenes</text>
+    <text x="58" y="200" fill="#BCD1C3" font-size="24">Desenvolvedor de aplicativos e soluções digitais</text>
+    <rect x="58" y="239" width="116" height="31" rx="15.5" fill="#234D35" stroke="#43875B"/>
+    <rect x="184" y="239" width="116" height="31" rx="15.5" fill="#234D35" stroke="#43875B"/>
+    <rect x="310" y="239" width="83" height="31" rx="15.5" fill="#234D35" stroke="#43875B"/>
+    <text x="116" y="259" font-size="12" fill="#D9FBE2" text-anchor="middle" font-weight="700" letter-spacing="1.2">ANDROID</text>
+    <text x="242" y="259" font-size="12" fill="#D9FBE2" text-anchor="middle" font-weight="700" letter-spacing="1.2">WINDOWS</text>
+    <text x="351.5" y="259" font-size="12" fill="#D9FBE2" text-anchor="middle" font-weight="700" letter-spacing="1.2">WEB</text>
+  </g>
+  <g transform="translate(915 74)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="0" width="225" height="138" rx="13" fill="#0E2419" stroke="#64CD86" stroke-width="2"/>
+    <path d="M0 26H225" stroke="#2B6341" stroke-width="1.5"/>
+    <circle cx="14" cy="13" r="3" fill="#81E69D"/><circle cx="26" cy="13" r="3" fill="#397A4D"/><circle cx="38" cy="13" r="3" fill="#397A4D"/>
+    <path d="M77 55L52 79L77 103M148 55L173 79L148 103M122 49L102 110" stroke="#81E69D" stroke-width="5"/>
+    <path d="M112.5 138V161M73 161H152" stroke="#64CD86" stroke-width="2.5"/>
+  </g>
+</svg>

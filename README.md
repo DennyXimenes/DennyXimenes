@@ -1,16 +1,37 @@
-## Hi there 👋
+![Denny Ximenes — Desenvolvedor de aplicativos e soluções digitais](assets/portfolio-banner.svg)
 
-<!--
-**SrDanvers/SrDanvers** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Olá, eu sou Denny Ximenes
 
-Here are some ideas to get you started:
+Desenvolvo aplicativos e soluções digitais voltados à organização, produtividade e experiências úteis no dia a dia. Meu trabalho reúne projetos para **Android, Windows e Web**, com foco em funcionalidade, experiência do usuário e melhoria contínua.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos em destaque
+
+| Projeto | Sobre | Acesso |
+| :--- | :--- | :---: |
+| **Somaí** | Controle de compras, despesas e integração com o computador. | [![Ver projeto Somaí](assets/botao-projeto.svg)](https://github.com/SrDanvers/somai-atualizacoes) |
+| **Meu Fluxo** | Organização e controle financeiro pessoal. | [![Ver projeto Meu Fluxo](assets/botao-projeto.svg)](https://github.com/SrDanvers/meufluxo-atualizacoes) |
+| **Calisxtreme** | Atividade física, acompanhamento de metas e histórico. | [![Ver projeto Calisxtreme](assets/botao-projeto.svg)](https://github.com/SrDanvers/calisxtreme-atualizacoes) |
+| **Cineluvra** | Descoberta e organização de títulos de entretenimento. | [![Ver projeto Cineluvra](assets/botao-projeto.svg)](https://github.com/SrDanvers/cineluvra-atualizacoes) |
+| **Camera 15 Pro** | Canal de atualizações oficiais do aplicativo de câmera. | [![Ver projeto Camera 15 Pro](assets/botao-projeto.svg)](https://github.com/SrDanvers/camera15pro-atualizacoes) |
+
+### Somaí — Site oficial
+
+Conheça o aplicativo, consulte as novidades e encontre os downloads oficiais para Android e Windows.
+
+[![Acessar site oficial do Somaí](assets/botao-site.svg)](https://somaioficial.netlify.app/)
+
+## Meu foco
+
+- Desenvolvimento de aplicativos e experiências digitais.
+- Soluções práticas para o cotidiano.
+- Interfaces organizadas, intuitivas e acessíveis.
+- Atualizações responsáveis e proteção das informações dos usuários.
+
+## Uma frase que me acompanha
+
+> Eu não gosto de perder – em nada…  
+> No entanto, eu cresci não com as minhas vitórias, mas com os contratempos.
+
+---
+
+**Denny Ximenes** • Transformando ideias em soluções digitais.
