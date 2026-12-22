@@ -2,5 +2,7 @@
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF0000"/><stop offset="1" stop-color="#7A0000"/></linearGradient></defs>
 <rect width="320" height="150" rx="26" fill="url(#g)"/>
 <rect x="10" y="10" width="300" height="130" rx="20" fill="#fff" fill-opacity="0.12" stroke="#fff" stroke-opacity="0.35"/>
-<text x="160" y="72" text-anchor="middle" font-family="Segoe UI,Arial" font-weight="800" font-size="34" fill="#fff">YouTube</text>
-<text x="160" y="108" text-anchor="middle" font-family="Segoe UI,Arial" font-size="20" fill="#fff">Júlia e Denny</text></svg>
+<rect x="128" y="26" width="64" height="44" rx="12" fill="#fff"/>
+<path d="M152 37 L152 59 L172 48 Z" fill="#FF0000"/>
+<text x="160" y="104" text-anchor="middle" font-family="Segoe UI,Arial" font-weight="800" font-size="28" fill="#fff">YouTube</text>
+<text x="160" y="130" text-anchor="middle" font-family="Segoe UI,Arial" font-size="17" fill="#fff">Júlia e Denny</text></svg>
