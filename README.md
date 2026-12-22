@@ -6,17 +6,17 @@
 
 # ME ACOMPANHE
 
-<a href="https://www.instagram.com/dennyximenes"><img src="assets/btn-instagram.svg" width="260" alt="Instagram @dennyximenes"/></a>
-<a href="https://www.youtube.com/@juliaedennyvlogs"><img src="assets/btn-youtube.svg" width="260" alt="YouTube Júlia e Denny"/></a>
-<a href="https://dennyximenes-links-oficial.netlify.app"><img src="assets/btn-links.svg" width="260" alt="Todos os meus links"/></a>
+<a href="https://www.instagram.com/dennyximenes"><img src="assets/btn-instagram.svg" width="32%" alt="Instagram @dennyximenes"/></a>
+<a href="https://www.youtube.com/@juliaedennyvlogs"><img src="assets/btn-youtube.svg" width="32%" alt="YouTube Júlia e Denny"/></a>
+<a href="https://dennyximenes-links-oficial.netlify.app"><img src="assets/btn-links.svg" width="32%" alt="Todos os meus links"/></a>
 
 # MEUS PROJETOS
 
-<a href="https://somaioficial.netlify.app"><img src="assets/card-somai.svg" width="420" alt="Somaí"/></a>
-<a href="https://cineluvra-oficial.netlify.app"><img src="assets/card-cineluvra.svg" width="420" alt="Cineluvra"/></a>
+<a href="https://somaioficial.netlify.app"><img src="assets/card-somai.svg" width="49%" alt="Somaí — Sua compra sob controle"/></a>
+<a href="https://cineluvra-oficial.netlify.app"><img src="assets/card-cineluvra.svg" width="49%" alt="Cineluvra — Filmes e séries sem anúncios"/></a>
 
-<a href="https://isoxps2.netlify.app"><img src="assets/card-isox.svg" width="420" alt="ISOX PS2"/></a>
-<a href="https://achoulevou-oficial.netlify.app"><img src="assets/card-achou.svg" width="420" alt="Achou? Levou!"/></a>
+<a href="https://isoxps2.netlify.app"><img src="assets/card-isox.svg" width="49%" alt="ISOX PS2 — PS2 no seu Android"/></a>
+<a href="https://achoulevou-oficial.netlify.app"><img src="assets/card-achou.svg" width="49%" alt="Achou? Levou! — Ofertas que valem a pena"/></a>
 
 </div>
 

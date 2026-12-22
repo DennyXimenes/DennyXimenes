@@ -1,6 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="190" viewBox="0 0 480 190">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B3D1E"/><stop offset="1" stop-color="#7AC70C"/></linearGradient></defs>
-<rect width="480" height="190" rx="28" fill="url(#g)"/>
-<rect x="14" y="14" width="452" height="162" rx="22" fill="#fff" fill-opacity="0.13" stroke="#fff" stroke-opacity="0.35"/>
-<text x="240" y="82" text-anchor="middle" font-family="Segoe UI,Arial" font-weight="800" font-size="40" fill="#fff">Somaí</text>
-<text x="240" y="128" text-anchor="middle" font-family="Segoe UI,Arial" font-size="21" fill="#fff">Sua compra sob controle</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="220" viewBox="0 0 560 220">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B3D1E"/><stop offset="1" stop-color="#2E9E4F"/></linearGradient></defs>
+<rect width="560" height="220" rx="30" fill="url(#g)"/>
+<rect x="15" y="15" width="530" height="190" rx="24" fill="#ffffff" fill-opacity="0.13" stroke="#ffffff" stroke-opacity="0.4" stroke-width="1.5"/>
+<text x="48" y="86" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="46" fill="#ffffff">Somaí</text>
+<text x="48" y="132" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#ffffff">Sua compra sob controle</text>
+<text x="48" y="178" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="24" fill="#ffffff">Abrir projeto</text><path d="M232 168 h26 M248 158 l12 10 l-12 10" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
