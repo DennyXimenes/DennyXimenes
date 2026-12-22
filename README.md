@@ -1,39 +1,40 @@
-![Denny Ximenes — Desenvolvedor de aplicativos e soluções digitais](assets/portfolio-banner.svg)
+<div align="center">
 
-## Olá, eu sou Denny Ximenes
+<img src="assets/banner.svg" alt="Denny Ximenes — Crio apps de verdade" width="100%"/>
 
-Desenvolvo aplicativos e soluções digitais voltados à organização, produtividade e experiências úteis no dia a dia. Meu trabalho reúne projetos para **Android, Windows e Web**, com foco em funcionalidade, experiência do usuário e melhoria contínua.
+![visitas](https://komarev.com/ghpvc/?username=DennyXimenes&label=visitas&color=7C4DFF&style=flat)
 
-## Projetos em destaque
+# ME ACOMPANHE
 
-| Projeto | Sobre | Acesso |
-| :--- | :--- | :---: |
-| **Somaí** | Controle de compras, despesas e integração com o computador. | [![Ver projeto Somaí](assets/botao-projeto.svg)](https://github.com/DennyXimenes/somai-atualizacoes) |
-| **Meu Fluxo** | Organização e controle financeiro pessoal. | [![Ver projeto Meu Fluxo](assets/botao-projeto.svg)](https://github.com/DennyXimenes/meufluxo-atualizacoes) |
-| **Calisxtreme** | Atividade física, acompanhamento de metas e histórico. | [![Ver projeto Calisxtreme](assets/botao-projeto.svg)](https://github.com/DennyXimenes/calisxtreme-atualizacoes) |
-| **Cineluvra** | Descoberta e organização de títulos de entretenimento. | [![Ver projeto Cineluvra](assets/botao-projeto.svg)](https://github.com/DennyXimenes/cineluvra-atualizacoes) |
-| **Camera 15 Pro** | Canal de atualizações oficiais do aplicativo de câmera. | [![Ver projeto Camera 15 Pro](assets/botao-projeto.svg)](https://github.com/DennyXimenes/camera15pro-atualizacoes) |
-| **ISOX PS2** | Emulador experimental para Android ARM64. | [![Ver projeto ISOX PS2](assets/botao-projeto.svg)](https://github.com/DennyXimenes/ISOX-PS2-Downloads) |
-| **Columba Studio** | Criação de fichas e catálogos de pombos ornamentais no Windows. | [![Ver projeto Columba Studio](assets/botao-projeto.svg)](https://github.com/DennyXimenes/Columba-Studio) |
+<a href="https://www.instagram.com/dennyximenes"><img src="assets/btn-instagram.svg" width="260" alt="Instagram @dennyximenes"/></a>
+<a href="https://www.youtube.com/@juliaedennyvlogs"><img src="assets/btn-youtube.svg" width="260" alt="YouTube Júlia e Denny"/></a>
+<a href="https://dennyximenes-links-oficial.netlify.app"><img src="assets/btn-links.svg" width="260" alt="Todos os meus links"/></a>
 
-### Somaí — Site oficial
+# MEUS PROJETOS
 
-Conheça o aplicativo, consulte as novidades e encontre os downloads oficiais para Android e Windows.
+<a href="https://somaioficial.netlify.app"><img src="assets/card-somai.svg" width="420" alt="Somaí"/></a>
+<a href="https://cineluvra-oficial.netlify.app"><img src="assets/card-cineluvra.svg" width="420" alt="Cineluvra"/></a>
 
-[![Acessar site oficial do Somaí](assets/botao-site.svg)](https://somaioficial.netlify.app/)
+<a href="https://isoxps2.netlify.app"><img src="assets/card-isox.svg" width="420" alt="ISOX PS2"/></a>
+<a href="https://achoulevou-oficial.netlify.app"><img src="assets/card-achou.svg" width="420" alt="Achou? Levou!"/></a>
 
-## Meu foco
+</div>
 
-- Desenvolvimento de aplicativos e experiências digitais.
-- Soluções práticas para o cotidiano.
-- Interfaces organizadas, intuitivas e acessíveis.
-- Atualizações responsáveis e proteção das informações dos usuários.
+## Quem sou eu
 
-## Uma frase que me acompanha
+Sou o **Denny Ximenes**, desenvolvedor independente de Fortaleza. Crio apps reais, do zero até a mão do usuário: Android, sites, automações e conteúdo.
 
-> Eu não gosto de perder – em nada…  
-> No entanto, eu cresci não com as minhas vitórias, mas com os contratempos.
+- **Somaí** — escaneie etiquetas e acompanhe o total da compra antes do caixa. Sua compra sob controle.
+- **Cineluvra** — filmes e séries sem anúncios, com 7 dias grátis pra testar.
+- **ISOX PS2** — a experiência do PS2 no Android.
+- **Achou? Levou!** — ofertas de eletrônica e games selecionadas todo dia.
 
----
+## Tecnologias
 
-**Denny Ximenes** • Transformando ideias em soluções digitais.
+Android · Kotlin · Java · JavaScript · HTML/CSS · Node.js · Netlify · GitHub
+
+<div align="center">
+
+**Desenvolvido por Denny Ximenes** — Fortaleza, Brasil
+
+</div>

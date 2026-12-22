@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0B3D1E"/><stop offset=".35" stop-color="#39C5BB"/><stop offset=".65" stop-color="#B5A0FF"/><stop offset="1" stop-color="#F76432"/>
+</linearGradient></defs>
+<rect width="1000" height="420" rx="36" fill="url(#g)"/>
+<rect x="42" y="42" width="916" height="336" rx="30" fill="#ffffff" fill-opacity="0.14" stroke="#ffffff" stroke-opacity="0.45"/>
+<text x="500" y="118" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="26" letter-spacing="8" fill="#ffffff">OLÁ, EU SOU O</text>
+<text x="500" y="205" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="800" font-size="78" fill="#ffffff">DENNY XIMENES</text>
+<text x="500" y="272" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="30" fill="#ffffff">
+<tspan>Crio apps de verdade<tspan fill="#C6FF00">|</tspan><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.7;.75;.95;1" dur="4s" repeatCount="indefinite"/></tspan></text>
+<g font-family="Segoe UI,Arial,sans-serif" font-size="24" fill="#ffffff">
+<circle cx="330" cy="335" r="8" fill="#C6FF00"/><text x="350" y="344">Android</text>
+<circle cx="490" cy="335" r="8" fill="#39C5BB"/><text x="510" y="344">Apps</text>
+<circle cx="620" cy="335" r="8" fill="#F76432"/><text x="640" y="344">Conteúdo</text></g></svg>
